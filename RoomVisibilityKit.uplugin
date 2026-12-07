@@ -1,0 +1,32 @@
+{
+	"FileVersion": 3,
+	"Version": 4,
+	"VersionName": "1.1-UE5.4",
+	"FriendlyName": "Room Visibility Kit",
+	"Description": "区域剔除/房间可见性：按触发框隐藏室内家具、细节与灯光，支持门控渲染分组。已适配 UE 5.4.4 源码版。",
+	"Category": "Rendering",
+	"CreatedBy": "NIBS",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"EngineVersion": "5.4.0",
+	"Modules": [
+		{
+			"Name": "RoomVisibilityKit",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine",
+				"Niagara"
+			]
+		}
+	],
+	"EnabledByDefault": true,
+	"Plugins": [
+		{
+			"Name": "Niagara",
+			"Enabled": true
+		}
+	]
+}
